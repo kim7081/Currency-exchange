@@ -1,0 +1,342 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Currency Exchange Update | James Mwangi</title>
+
+<style>
+:root {
+  --navy: #10243a;
+  --blue: #1769aa;
+  --green: #16845b;
+  --ink: #172536;
+  --muted: #687789;
+  --line: #e5ebf1;
+  --bg: #f3f6fa;
+  --amber: #a76608;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  font-family: Inter, Segoe UI, Arial, sans-serif;
+  color: var(--ink);
+  padding: 28px 14px;
+}
+
+.wrap {
+  max-width: 760px;
+  margin: auto;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.brand {
+  font-weight: 800;
+  color: var(--navy);
+  font-size: 15px;
+}
+
+.tag {
+  font-size: 11px;
+  color: var(--blue);
+  background: #e7f1fb;
+  padding: 7px 10px;
+  border-radius: 30px;
+  font-weight: 700;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 14px 40px rgba(20,45,70,.08);
+}
+
+.hero {
+  background: linear-gradient(125deg,#10243a,#174c78);
+  color: #fff;
+  padding: 30px;
+}
+
+.kicker {
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 10px;
+  opacity: .78;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 27px;
+  margin: 10px 0 8px;
+  line-height: 1.2;
+}
+
+.hero p {
+  color: #d9e7f4;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.content {
+  padding: 26px 30px;
+}
+
+.status {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px;
+  border: 1px solid #cce9dc;
+  background: #f0faf5;
+  border-radius: 13px;
+  margin-bottom: 22px;
+}
+
+.check {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #d8f2e5;
+  color: var(--green);
+  font-weight: 900;
+  flex: 0 0 28px;
+}
+
+.status strong {
+  display: block;
+  color: #146344;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.status span {
+  font-size: 12px;
+  color: #537263;
+  line-height: 1.5;
+}
+
+h2 {
+  font-size: 15px;
+  margin: 22px 0 12px;
+  color: var(--navy);
+}
+
+.details {
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  padding: 4px 16px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+
+.row:last-child {
+  border: 0;
+}
+
+.row span:first-child {
+  color: var(--muted);
+}
+
+.row strong {
+  text-align: right;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.notice {
+  margin-top: 18px;
+  padding: 16px;
+  border-radius: 13px;
+  background: #fff8ec;
+  border: 1px solid #f1dfbd;
+}
+
+.notice strong {
+  color: var(--amber);
+  font-size: 14px;
+}
+
+.notice p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #725b36;
+  margin: 7px 0 0;
+}
+
+.note {
+  font-size: 12px;
+  line-height: 1.65;
+  color: var(--muted);
+  margin-top: 20px;
+}
+
+.footer {
+  padding: 18px 30px;
+  background: #f8fafc;
+  border-top: 1px solid var(--line);
+  font-size: 11px;
+  line-height: 1.6;
+  color: #748194;
+}
+
+@media(max-width:520px) {
+  body {
+    padding: 14px 10px;
+  }
+
+  .hero {
+    padding: 24px 20px;
+  }
+
+  .content {
+    padding: 20px;
+  }
+
+  .footer {
+    padding: 16px 20px;
+  }
+
+  h1 {
+    font-size: 23px;
+  }
+
+  .row {
+    font-size: 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrap">
+
+  <div class="top">
+    <div class="brand">CURRENCY EXCHANGE UPDATE</div>
+    <div class="tag">PAYMENT INFORMATION</div>
+  </div>
+
+  <main class="card">
+
+    <section class="hero">
+      <div class="kicker">Transaction update</div>
+
+      <h1>Currency conversion update</h1>
+
+      <p>
+        Prepared for James Mwangi. This page summarizes
+        the exchange update and the outstanding item
+        reported by the officer.
+      </p>
+    </section>
+
+    <section class="content">
+
+      <div class="status">
+
+        <div class="check">✓</div>
+
+        <div>
+          <strong>Exchange reported as completed</strong>
+
+          <span>
+            The officer handling the exchange has reportedly
+            confirmed that the funds were converted into
+            Kenyan Shillings.
+          </span>
+        </div>
+
+      </div>
+
+      <h2>Recipient details</h2>
+
+      <div class="details">
+
+        <div class="row">
+          <span>Recipient</span>
+          <strong>James Mwangi</strong>
+        </div>
+
+        <div class="row">
+          <span>Currency after conversion</span>
+          <strong>Kenyan Shillings (KES)</strong>
+        </div>
+
+        <div class="row">
+          <span>Exchange update</span>
+          <strong>Reported complete</strong>
+        </div>
+
+        <div class="row">
+          <span>Account credit</span>
+          <strong>Awaiting confirmation</strong>
+        </div>
+
+      </div>
+
+      <h2>Outstanding item</h2>
+
+      <div class="notice">
+
+        <strong>
+          KSh 1,690 — reported processing/work fee
+        </strong>
+
+        <p>
+          This amount has been described as the remaining
+          fee connected with the exchange process. Verify
+          the fee, its purpose, and the recipient through
+          the relevant financial institution using
+          independently obtained official contact details
+          before paying. Do not pay based only on this message.
+        </p>
+
+      </div>
+
+      <p class="note">
+        <strong>Important:</strong>
+        This is an informational summary, not a bank receipt
+        or proof of payment. A converted amount should only
+        be described as credited once James can verify the
+        deposit directly in his account or through an
+        official bank confirmation.
+      </p>
+
+    </section>
+
+    <div class="footer">
+      For record-keeping only · No bank, government agency,
+      or financial institution endorsement is implied.
+    </div>
+
+  </main>
+
+</div>
+
+</body>
+</html>
